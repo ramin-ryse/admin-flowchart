@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RYSE Admissions Flowchart</title>
+</head>
+<body>
+  <h1>RYSE Admissions Flowchart</h1>
+  <div class="mermaid">
+flowchart TD
+  A[A) Quick VOB]\nA-->B[B) Pre-assessment]\nB-->C[C) Billing VOB]\nC-->D{Approved?}\nD-->|Yes|E[Intake]\nD-->|No|X[Stop]
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script>mermaid.initialize({ startOnLoad: true, theme: "default" });</script>
+</body>
+</html>
